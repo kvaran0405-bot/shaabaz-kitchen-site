@@ -1,0 +1,13 @@
+# Free hosting settings: plain website, nothing to build.
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/videos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
