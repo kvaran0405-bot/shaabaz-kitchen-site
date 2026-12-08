@@ -1,6 +1,6 @@
 # Dish photo credits
 
-These photos come from Wikimedia Commons. Each one is free to use on this website as long as we
+These photos come from Wikimedia Commons and Flickr. The full list of photographers is on credits.html. Each one is free to use on this website as long as we
 credit the photographer and name the licence, which this file does. Photos under a CC BY-SA licence
 may be changed (we resized them) and the changed copy keeps the same licence.
 
@@ -64,7 +64,7 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Tandoori Prawns | tandoori-prawns.jpg | Annie Mole | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tandoori_prawns_and_nan_bread.jpg |
 | Wedges | wedges.jpg | Gpkp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Potato_wedges,_Bengaluru_(2026).jpg |
 
-## Still waiting for a photo (51 dishes)
+## Still waiting for a photo (31 dishes)
 
 No free photo was found that clearly shows these exact dishes, so they show the plain card for now.
 Save your own photo here with the file name from README.md and it appears on the site.
@@ -72,24 +72,16 @@ Save your own photo here with the file name from README.md and it appears on the
 - Bee Hoon Goreng Biryani
 - Fragrant Rice
 - Kampong Fried Mee Siam
-- Mee Hoon Goreng Putih
 - Cereal Chicken
-- Kicap Chicken
 - Chicken Roast
 - Bisme Green Chicken
-- Black Pepper Chicken
 - Garlic Chicken
 - Hotdog Sambal
-- Black Pepper Prawn
 - Salted Egg Prawn
 - Udang Tiga Rasa
-- Sambal Prawn
 - Black Pepper Fish
-- Fried Fish
 - Ikan Bilis and Quail Egg Sambal
-- Lamb Masala
 - Lamb Mysore
-- Pepper Lamb
 - Lamb Ribs Masala
 - Kodal Masala
 - Eeral Masala
@@ -98,25 +90,13 @@ Save your own photo here with the file name from README.md and it appears on the
 - Stir Fried French Bean with Sambal Belachan
 - Sambal Goreng Tahu and Tempeh
 - Broccoli and Mushroom with Soy Sauce
-- Vegetables Chap Chye with Oyster Sauce
-- Kerabu Salad
-- Fried Bittergourd
 - Tahu Kipas
 - Acar Kuning
-- Chicken Meatball
 - Enoki Mushroom Fritters
 - Egg Tofu with Mushroom
+- Sambal Goreng Pengantin
 - Steamed Chicken Siew Mai
-- Garden Salad with Smoked Duck and Roasted Sesame Sauce
 - Thai Spicy Prawn Mango Salad
 - Vegetarian Peking Duck Crepe
 - Masala Fries
 - Honeydew Sago
-- Ice Fruit Cocktail with Longan
-- Cheng Tng
-- Chin Chow with Longan
-- Fried Mantou
-- Ngoh Hiang
-- Sotong Sambal
-- Stir Fried Lamb
-- Sambal Goreng Pengantin
