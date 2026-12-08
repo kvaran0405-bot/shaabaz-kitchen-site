@@ -35,7 +35,6 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Fish with Green Sambal Chilli | fish-with-green-sambal-chilli.jpg | Mdsheth1986 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ikan_Tongkol_Masak_Sambal_Hijau_Ijo.jpg |
 | Fried Chicken | fried-chicken.jpg | T.Tseng | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Fried_chicken_(25163375255).jpg |
 | Fried Kway Teow | fried-kway-teow.jpg | Foodi-elaine | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Malaysian_Char_Kuey_Teow.jpg |
-| Fried Mantou | fried-mantou.jpg | CNEcija12345 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Deep-fried_mantou.jpg |
 | Fried Prawn | fried-prawn.jpg | doomoak | CC0 | https://commons.wikimedia.org/wiki/File:Saeu-twigim.jpg |
 | Fruit Rojak | fruit-rojak.jpg | Alpha from Melbourne, Australia | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Aunt_Lay_Leong%27s_Penang_Fruit_Rojak_(2875298186).jpg |
 | Ghee Rice | ghee-rice.jpg | Nundhaa | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ghee_Rice_Plain_Pulav.JPG |
@@ -46,7 +45,6 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Lamb Biryani | lamb-biryani.jpg | AKSHRAJJODHA | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lamb_Biryani.jpg |
 | Lamb Kurma | lamb-kurma.jpg | Sharnab neogi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mutton_Korma_(Indian).jpg |
 | Lamb Rogan Josh | lamb-rogan-josh.jpg | Rajatsingh8808 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mutton_rogan_Josh_(kashmiri_cuisine).jpg |
-| Ngoh Hiang | ngoh-hiang.jpg | Choo Yut Shing from Singapore, Singapore | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ngoh_Hiang_(52705597159).jpg |
 | Oriental Fried Rice | oriental-fried-rice.jpg | Archon6812 | Public domain | https://commons.wikimedia.org/wiki/File:Chinese_fried_rice.jpg |
 | Osmanthus Jelly with Wolfberries | osmanthus-jelly-with-wolfberries.jpg | Aigars Mahinovs | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Wolfberry_and_Osmanthus_Jelly.jpg |
 | Paneer Tikka | paneer-tikka.jpg | Namitakhaire | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Paneer_Tikka_Kabab.JPG |
@@ -57,11 +55,8 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Prawn Masala | prawn-masala.jpg | Aiswaryamenonp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Prawns_Masala.jpg |
 | Salted Egg Chicken | salted-egg-chicken.jpg | Wide Awake! | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Salted_Egg_Chicken_from_BOK_Korean_Fried_Chicken_in_Talamban_(2026-07-19).jpg |
 | Sambal Balado Eggplant | sambal-balado-eggplant.jpg | Gunawan Kartapranata | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Terong_Balado_1.jpg |
-| Sambal Goreng Pengantin | sambal-goreng-pengantin.jpg | Mdsheth1986 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sambal_Goreng_Pengantin.jpg |
 | Sambal Telur | sambal-telur.jpg | Mdsheth1986 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sambal_Tumis_Telur.jpg |
 | Satay | satay.jpg | Gunawan Kartapranata | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Chicken_satay_on_banana_leaf_in_Java.jpg |
-| Sotong Sambal | sotong-sambal.jpg | Gunawan Kartapranata | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nasi_Lemak_Sambal_Cumi_in_Indonesia_2.jpg |
-| Stir Fried Lamb | stir-fried-lamb.jpg | Daderot | CC0 | https://commons.wikimedia.org/wiki/File:Lamb,_stir-fried_with_vegetables_-_London,_UK.jpg |
 | Sweet and Sour Chicken | sweet-and-sour-chicken.jpg | Judgefloro | CC0 | https://commons.wikimedia.org/wiki/File:9681KIng%27s_Special_and_Sweet_%26_Sour_Chicken_08.jpg |
 | Sweet and Sour Fish | sweet-and-sour-fish.jpg | Yun Huang Yong from Harbord, Australia | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Deep_fried_fish_in_a_sweet_%26_sour_sauce.jpg |
 | Tandoori Chicken | tandoori-chicken.jpg | Miansari66 | CC0 | https://commons.wikimedia.org/wiki/File:Tandoori_Chicken_1.JPG |
@@ -69,7 +64,7 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Tandoori Prawns | tandoori-prawns.jpg | Annie Mole | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tandoori_prawns_and_nan_bread.jpg |
 | Wedges | wedges.jpg | Gpkp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Potato_wedges,_Bengaluru_(2026).jpg |
 
-## Still waiting for a photo (46 dishes)
+## Still waiting for a photo (51 dishes)
 
 No free photo was found that clearly shows these exact dishes, so they show the plain card for now.
 Save your own photo here with the file name from README.md and it appears on the site.
@@ -120,3 +115,8 @@ Save your own photo here with the file name from README.md and it appears on the
 - Ice Fruit Cocktail with Longan
 - Cheng Tng
 - Chin Chow with Longan
+- Fried Mantou
+- Ngoh Hiang
+- Sotong Sambal
+- Stir Fried Lamb
+- Sambal Goreng Pengantin
