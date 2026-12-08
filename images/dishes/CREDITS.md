@@ -44,7 +44,7 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Ikan Tiga Rasa | ikan-tiga-rasa.jpg | Takeaway | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pla_tub_tim_tod_samrod.jpg |
 | Kebabs | kebabs.jpg | Cyapoj | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Beef_Kebab_and_Pita.jpg |
 | Kueh Pie Tee | kueh-pie-tee.jpg | Alpha from Melbourne, Australia | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Pie-Tee_-_Aunty_Nat_(4591377212).jpg |
-| Lamb Biryani | lamb-biryani.jpg | Shaabaz Kitchen | Own photo | Kamal's Google Drive |
+| Chulia Biryani (lamb) | chulia-biryani.jpg | Shaabaz Kitchen | Own photo | Kamal's Google Drive |
 | Lamb Kurma | lamb-kurma.jpg | Sharnab neogi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mutton_Korma_(Indian).jpg |
 | Lamb Rogan Josh | lamb-rogan-josh.jpg | Rajatsingh8808 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mutton_rogan_Josh_(kashmiri_cuisine).jpg |
 | Oriental Fried Rice | oriental-fried-rice.jpg | Archon6812 | Public domain | https://commons.wikimedia.org/wiki/File:Chinese_fried_rice.jpg |
