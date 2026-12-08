@@ -32,6 +32,8 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Fish Pakora | fish-pakora.jpg | Biswarup Ganguly | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Fish_Pakora_-_Kolkata_2013-10-11_3292.JPG |
 | Fish Tikka | fish-tikka.jpg | Miansari66 | CC0 | https://commons.wikimedia.org/wiki/File:Fish_Tikka.JPG |
 | Fish with Green Sambal Chilli | fish-with-green-sambal-chilli.jpg | Mdsheth1986 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ikan_Tongkol_Masak_Sambal_Hijau_Ijo.jpg |
+| Bisme Green Chicken | bisme-green-chicken.jpg | Shaabaz Kitchen | Own photo | Kamal's SK Catalogue (Drive) |
+| Lamb Mysore | lamb-mysore.jpg | Shaabaz Kitchen | Own photo | Kamal's SK Catalogue (Drive) |
 | Chicken Roast | chicken-roast.jpg | Shaabaz Kitchen | Own photo | Kamal's Google Drive |
 | Fried Chicken | fried-chicken.jpg | Shaabaz Kitchen | Own photo | Kamal's Google Drive |
 | Fried Kway Teow | fried-kway-teow.jpg | Foodi-elaine | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Malaysian_Char_Kuey_Teow.jpg |
@@ -74,14 +76,12 @@ Save your own photo here with the file name from README.md and it appears on the
 - Fragrant Rice
 - Kampong Fried Mee Siam
 - Cereal Chicken
-- Bisme Green Chicken
 - Garlic Chicken
 - Hotdog Sambal
 - Salted Egg Prawn
 - Udang Tiga Rasa
 - Black Pepper Fish
 - Ikan Bilis and Quail Egg Sambal
-- Lamb Mysore
 - Lamb Ribs Masala
 - Kodal Masala
 - Eeral Masala
