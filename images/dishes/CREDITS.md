@@ -1,4 +1,4 @@
-﻿# Dish photo credits
+# Dish photo credits
 
 These photos come from Wikimedia Commons and Flickr. The full list of photographers is on credits.html. Each one is free to use on this website as long as we
 credit the photographer and name the licence, which this file does. Photos under a CC BY-SA licence
@@ -10,7 +10,6 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Bakwan (Veg Fritters) | bakwan-veg-fritters.jpg | Pijri Paijar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bala-bala_(bakwan_sayur)_05.jpg |
 | Beef Curry | beef-curry.jpg | Dr. Chinchu C. | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kerala_Beef_Curry.jpg |
 | Beef Rendang | beef-rendang.jpg | Miansari66 | CC0 | https://commons.wikimedia.org/wiki/File:Beef_Rendang..JPG |
-| Bhindi Fry | bhindi-fry.jpg | Shreya Shetty | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bhindi_Fry.JPG |
 | Biryani Rice | biryani-rice.jpg | Muhammad Umair Mirza | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Biryani_of_Lahore.jpg |
 | Brownies | brownies.jpg | Missvain | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Dolly_Pardon%27s_Fabulously_Fudgy_Brownies_-_October_2023_-_Sarah_Stierch.jpg |
 | Bubur Pulut Hitam | bubur-pulut-hitam.jpg | amrufm | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Bubur_Pulut_Hitam.jpg |
@@ -70,7 +69,8 @@ No free photo was found that clearly shows these exact dishes, so they show the 
 Save your own photo here with the file name from README.md and it appears on the site.
 
 - Bee Hoon Goreng Biryani
-- Bhindi Fry`n- Fragrant Rice
+- Bhindi Fry
+- Fragrant Rice
 - Kampong Fried Mee Siam
 - Cereal Chicken
 - Chicken Roast
