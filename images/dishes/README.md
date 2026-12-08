@@ -9,7 +9,7 @@ The menu page shows it automatically. Until then the card shows the dish name on
 - `fried-kway-teow.jpg`: Fried Kway Teow
 - `fragrant-rice.jpg`: Fragrant Rice
 - `biryani-rice.jpg`: Biryani Rice
-- `lamb-biryani.jpg`: Lamb Biryani
+- `chulia-biryani.jpg`: Chulia Biryani (lamb)
 - `chicken-biryani.jpg`: Chicken Biryani
 - `ghee-rice.jpg`: Ghee Rice
 - `oriental-fried-rice.jpg`: Oriental Fried Rice
