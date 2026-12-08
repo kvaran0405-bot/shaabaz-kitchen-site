@@ -64,7 +64,7 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Tandoori Prawns | tandoori-prawns.jpg | Annie Mole | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tandoori_prawns_and_nan_bread.jpg |
 | Wedges | wedges.jpg | Gpkp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Potato_wedges,_Bengaluru_(2026).jpg |
 
-## Still waiting for a photo (31 dishes)
+## Still waiting for a photo (32 dishes)
 
 No free photo was found that clearly shows these exact dishes, so they show the plain card for now.
 Save your own photo here with the file name from README.md and it appears on the site.
@@ -90,6 +90,7 @@ Save your own photo here with the file name from README.md and it appears on the
 - Stir Fried French Bean with Sambal Belachan
 - Sambal Goreng Tahu and Tempeh
 - Broccoli and Mushroom with Soy Sauce
+- Fried Bittergourd
 - Tahu Kipas
 - Acar Kuning
 - Enoki Mushroom Fritters
