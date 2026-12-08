@@ -6,7 +6,7 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 
 | Dish | File | Photographer | Licence | Source |
 | --- | --- | --- | --- | --- |
-| Ayam Masak Merah | ayam-masak-merah.jpg | Wiki Farazi | CC0 | https://commons.wikimedia.org/wiki/File:Nasi_ayam_masak_merah_(Menu_Rahmah)_at_Lotus%27s_Mutiara_Damansara_20231112_122836.jpg |
+| Ayam Masak Merah | ayam-masak-merah.jpg | Shaabaz Kitchen | Own photo | Kamal's Google Drive (mus edited) |
 | Bakwan (Veg Fritters) | bakwan-veg-fritters.jpg | Pijri Paijar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bala-bala_(bakwan_sayur)_05.jpg |
 | Beef Curry | beef-curry.jpg | Dr. Chinchu C. | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kerala_Beef_Curry.jpg |
 | Beef Rendang | beef-rendang.jpg | Miansari66 | CC0 | https://commons.wikimedia.org/wiki/File:Beef_Rendang..JPG |
@@ -47,7 +47,7 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Oriental Fried Rice | oriental-fried-rice.jpg | Archon6812 | Public domain | https://commons.wikimedia.org/wiki/File:Chinese_fried_rice.jpg |
 | Osmanthus Jelly with Wolfberries | osmanthus-jelly-with-wolfberries.jpg | Aigars Mahinovs | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Wolfberry_and_Osmanthus_Jelly.jpg |
 | Paneer Tikka | paneer-tikka.jpg | Namitakhaire | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Paneer_Tikka_Kabab.JPG |
-| Peanut Sesame Ball | peanut-sesame-ball.jpg | MOs810 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Jian_dui_in_London_(Chinatown).jpg |
+| Peanut Sesame Ball | peanut-sesame-ball.jpg | Shaabaz Kitchen | Own photo | Kamal's Google Drive (mus edited) |
 | Pengat Pisang Sago | pengat-pisang-sago.jpg | Dr.Francostein1975 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pengat_Pisang.jpg |
 | Pepper Chicken | pepper-chicken.jpg | Vis M | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pepper_chicken_2.jpg |
 | Popiah | popiah.jpg | ProjectManhattan | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Popiah_2.jpg |
