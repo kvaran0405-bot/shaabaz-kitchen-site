@@ -1,0 +1,9 @@
+{
+  "name": "shaabaz-kitchen-site",
+  "private": true,
+  "description": "Shaabaz Kitchen website. Only the staff event board's helper server needs this.",
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

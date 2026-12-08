@@ -1,7 +1,17 @@
 # Free hosting settings: plain website, nothing to build.
+# The staff event board's private helper server lives in netlify/functions.
 [build]
   publish = "."
   command = ""
+
+[functions]
+  directory = "netlify/functions"
+
+[[headers]]
+  for = "/staff.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
 
 [[headers]]
   for = "/videos/*"
