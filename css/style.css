@@ -558,3 +558,14 @@ input, select, textarea { background: rgba(18, 7, 8, .5); }
 .dish-credit a { color: var(--gold); }
 .bento-contact { margin-top: 8px; font-size: .9rem; }
 .bento-contact a { color: var(--gold); white-space: nowrap; }
+
+/* Season's Promo (festive panel) */
+.promo { display: grid; grid-template-columns: minmax(220px, 380px) 1fr; gap: 32px; padding: 28px; margin-bottom: 24px; align-items: start; }
+.promo-poster { width: 100%; height: auto; border-radius: 12px; display: block; }
+.promo-info h3 { color: var(--gold); margin: 0 0 10px; }
+.promo-info h3 + .promo-list { margin-bottom: 22px; }
+.promo-list { list-style: none; }
+.promo-list li { padding: 7px 0 7px 20px; border-bottom: 1px dashed var(--line-soft); position: relative; font-size: .95rem; }
+.promo-list li::before { content: "✦"; position: absolute; left: 0; top: 9px; font-size: .6rem; color: var(--gold); }
+.promo-social { color: var(--muted); font-size: .9rem; margin: 4px 0 18px; }
+@media (max-width: 720px) { .promo { grid-template-columns: 1fr; padding: 18px; } .promo-poster { max-width: 380px; margin: 0 auto; } }
