@@ -32,7 +32,8 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Fish Pakora | fish-pakora.jpg | Biswarup Ganguly | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Fish_Pakora_-_Kolkata_2013-10-11_3292.JPG |
 | Fish Tikka | fish-tikka.jpg | Miansari66 | CC0 | https://commons.wikimedia.org/wiki/File:Fish_Tikka.JPG |
 | Fish with Green Sambal Chilli | fish-with-green-sambal-chilli.jpg | Mdsheth1986 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ikan_Tongkol_Masak_Sambal_Hijau_Ijo.jpg |
-| Fried Chicken | fried-chicken.jpg | T.Tseng | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Fried_chicken_(25163375255).jpg |
+| Chicken Roast | chicken-roast.jpg | Shaabaz Kitchen | Own photo | Kamal's Google Drive |
+| Fried Chicken | fried-chicken.jpg | Shaabaz Kitchen | Own photo | Kamal's Google Drive |
 | Fried Kway Teow | fried-kway-teow.jpg | Foodi-elaine | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Malaysian_Char_Kuey_Teow.jpg |
 | Fried Prawn | fried-prawn.jpg | doomoak | CC0 | https://commons.wikimedia.org/wiki/File:Saeu-twigim.jpg |
 | Fruit Rojak | fruit-rojak.jpg | Alpha from Melbourne, Australia | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Aunt_Lay_Leong%27s_Penang_Fruit_Rojak_(2875298186).jpg |
@@ -41,7 +42,7 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Ikan Tiga Rasa | ikan-tiga-rasa.jpg | Takeaway | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pla_tub_tim_tod_samrod.jpg |
 | Kebabs | kebabs.jpg | Cyapoj | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Beef_Kebab_and_Pita.jpg |
 | Kueh Pie Tee | kueh-pie-tee.jpg | Alpha from Melbourne, Australia | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Pie-Tee_-_Aunty_Nat_(4591377212).jpg |
-| Lamb Biryani | lamb-biryani.jpg | AKSHRAJJODHA | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lamb_Biryani.jpg |
+| Lamb Biryani | lamb-biryani.jpg | Shaabaz Kitchen | Own photo | Kamal's Google Drive |
 | Lamb Kurma | lamb-kurma.jpg | Sharnab neogi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mutton_Korma_(Indian).jpg |
 | Lamb Rogan Josh | lamb-rogan-josh.jpg | Rajatsingh8808 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mutton_rogan_Josh_(kashmiri_cuisine).jpg |
 | Oriental Fried Rice | oriental-fried-rice.jpg | Archon6812 | Public domain | https://commons.wikimedia.org/wiki/File:Chinese_fried_rice.jpg |
@@ -73,7 +74,6 @@ Save your own photo here with the file name from README.md and it appears on the
 - Fragrant Rice
 - Kampong Fried Mee Siam
 - Cereal Chicken
-- Chicken Roast
 - Bisme Green Chicken
 - Garlic Chicken
 - Hotdog Sambal
