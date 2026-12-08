@@ -285,7 +285,7 @@
       var now = performance.now(), dist = Math.hypot(e.clientX - lx, e.clientY - ly);
       if (now - lastT > 28 && dist > 6) { puff(e.clientX, e.clientY, dist > 40 ? 3 : 2, 1, e.clientX - lx, e.clientY - ly); lastT = now; lx = e.clientX; ly = e.clientY; }
     }, { passive: true });
-    addEventListener("pointerdown", function (e) { puff(e.clientX, e.clientY, 14, 1.6); }, { passive: true });
+    if (fine) addEventListener("pointerdown", function (e) { puff(e.clientX, e.clientY, 14, 1.6); }, { passive: true });
     document.addEventListener("mouseleave", function () { if (dot) dot.classList.remove("on"); });
     if (dot) $$("a, button, input, select, textarea").forEach(function (el) {
       el.addEventListener("mouseenter", function () { dot.classList.add("hover"); });
