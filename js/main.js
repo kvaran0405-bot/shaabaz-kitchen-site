@@ -109,6 +109,16 @@
     } else lazyV.forEach(function (v) { v.preload = "auto"; v.play(); });
   }
 
+  /* ---- Dish list filter (menus page) ---- */
+  var dfs = $$("[data-dish-filter]");
+  dfs.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var f = b.getAttribute("data-dish-filter");
+      dfs.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      $$(".dish").forEach(function (d) { d.hidden = f !== "all" && d.getAttribute("data-cat") !== f; });
+    });
+  });
+
   /* ---- Fade in on scroll ---- */
   var items = $$(".reveal");
   if ("IntersectionObserver" in window && !reduce) {

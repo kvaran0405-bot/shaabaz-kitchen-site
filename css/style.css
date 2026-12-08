@@ -539,3 +539,18 @@ input, select, textarea { background: rgba(18, 7, 8, .5); }
 
 /* ---------- Clean look for sharing: hide the "photo goes here" labels until real photos arrive ---------- */
 .photo-tag, .ph span { display: none !important; }
+
+/* ---------- Full dish list on the menus page ---------- */
+.dish-section { margin-top: 90px; scroll-margin-top: 110px; }
+.dish-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 28px 0 30px; }
+.dish-filters .chip small { opacity: .6; font-size: .72em; margin-left: 2px; }
+.dish-filters .chip[aria-pressed="true"] { background: linear-gradient(135deg, var(--maroon), #6a1414); border-color: var(--gold); }
+.dish-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
+.dish { margin: 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: rgba(26, 11, 12, .55); transition: transform .3s, border-color .3s; }
+.dish:hover { transform: translateY(-4px); border-color: var(--gold); }
+.dish .ph { aspect-ratio: 4 / 3; border-radius: 0; padding: 0; }
+.dish .ph:not(.has-photo)::after { content: ""; width: 34px; height: 34px; opacity: .35;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e2b65a' stroke-width='1.4'%3E%3Cpath d='M3 13h18a9 9 0 0 1-18 0z'/%3E%3Cpath d='M8 9c0-2 2-2 2-4M12 9c0-2 2-2 2-4M16 9c0-2 2-2 2-4'/%3E%3C/svg%3E") center/contain no-repeat; }
+.dish figcaption { padding: 12px 14px 14px; font-size: .9rem; font-weight: 500; line-height: 1.35; }
+.dish[hidden] { display: none; }
+@media (max-width: 560px) { .dish-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; } .dish figcaption { font-size: .8rem; padding: 10px; } }
