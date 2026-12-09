@@ -10,7 +10,7 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Bakwan (Veg Fritters) | bakwan-veg-fritters.jpg | Pijri Paijar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bala-bala_(bakwan_sayur)_05.jpg |
 | Beef Curry | beef-curry.jpg | Dr. Chinchu C. | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kerala_Beef_Curry.jpg |
 | Beef Rendang | beef-rendang.jpg | Miansari66 | CC0 | https://commons.wikimedia.org/wiki/File:Beef_Rendang..JPG |
-| Biryani Rice | biryani-rice.jpg | Muhammad Umair Mirza | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Biryani_of_Lahore.jpg |
+| Biryani Rice | biryani-rice.jpg | Shaabaz Kitchen | Own photo | Shaabaz Kitchen |
 | Brownies | brownies.jpg | Missvain | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Dolly_Pardon%27s_Fabulously_Fudgy_Brownies_-_October_2023_-_Sarah_Stierch.jpg |
 | Bubur Pulut Hitam | bubur-pulut-hitam.jpg | amrufm | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Bubur_Pulut_Hitam.jpg |
 | Butter Chicken | butter-chicken.jpg | stu_spivack | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Chicken_makhani.jpg |
@@ -61,7 +61,7 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Satay | satay.jpg | Gunawan Kartapranata | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Chicken_satay_on_banana_leaf_in_Java.jpg |
 | Sweet and Sour Chicken | sweet-and-sour-chicken.jpg | Judgefloro | CC0 | https://commons.wikimedia.org/wiki/File:9681KIng%27s_Special_and_Sweet_%26_Sour_Chicken_08.jpg |
 | Sweet and Sour Fish | sweet-and-sour-fish.jpg | Yun Huang Yong from Harbord, Australia | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Deep_fried_fish_in_a_sweet_%26_sour_sauce.jpg |
-| Tandoori Chicken | tandoori-chicken.jpg | Miansari66 | CC0 | https://commons.wikimedia.org/wiki/File:Tandoori_Chicken_1.JPG |
+| Tandoori Chicken | tandoori-chicken.jpg | Shaabaz Kitchen | Own photo | Shaabaz Kitchen |
 | Tandoori Mushrooms | tandoori-mushrooms.jpg | Dethans | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Tandoori_Mushroom.jpg |
 | Tandoori Prawns | tandoori-prawns.jpg | Annie Mole | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tandoori_prawns_and_nan_bread.jpg |
 | Wedges | wedges.jpg | Gpkp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Potato_wedges,_Bengaluru_(2026).jpg |
