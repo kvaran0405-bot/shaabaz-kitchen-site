@@ -79,6 +79,19 @@
 
   var y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
 
+  /* ---- Gallery images/clips: retry once if a file fails (e.g. mid-update), then hide the empty box ---- */
+  $$(".masonry img, .masonry video").forEach(function (m) {
+    m.addEventListener("error", function () {
+      if (!m.dataset.retried) {
+        m.dataset.retried = "1";
+        var u = m.getAttribute("src");
+        m.setAttribute("src", u + (u.indexOf("?") < 0 ? "?" : "&") + "r=" + Date.now());
+        return;
+      }
+      var f = m.closest("figure"); if (f) f.style.display = "none";
+    });
+  });
+
   /* ---- Photos: if images/photos/<name> exists, show it ---- */
   $$("[data-photo]").forEach(function (el) {
     var src = el.getAttribute("data-photo"), img = new Image();
