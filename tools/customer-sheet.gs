@@ -22,7 +22,7 @@
  *     then Deploy > Manage deployments > edit > Version: New version > Deploy.
  */
 var ALERT_EMAIL = "";              // leave empty to email the sheet owner (you)
-var MY_WHATSAPP = "";              // e.g. "6591234567" (country code, no + or spaces)
+var MY_WHATSAPP = "6581832445";    // Kamal's WhatsApp (country code, no + or spaces)
 var CALLMEBOT_KEY = "";            // the key CallMeBot sends you
 
 var HEADERS = ["Received", "Type", "Order no.", "Name", "Phone", "Email", "Event date", "Time",
