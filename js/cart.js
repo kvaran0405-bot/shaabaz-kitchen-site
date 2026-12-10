@@ -131,11 +131,10 @@
     var have = find(item.id);
     if (have) {
       if (item.kind === "dish" || item.price == null) { showToast("<b>" + esc(item.name) + "</b> is already in your order."); return; }
-      have.qty += item.cat === "bento" ? 10 : 1;
+      have.qty += 1;
     } else {
       var qty = 1;
-      if (isBento(item)) qty = bentoCount() >= BENTO_MIN ? 10 : BENTO_MIN - bentoCount();
-      if (item.cat === "bento" && !isBento(item)) qty = 10;
+      if (isBento(item)) qty = bentoCount() >= BENTO_MIN ? 1 : BENTO_MIN - bentoCount();
       state.items.push({ id: item.id, name: item.name, cat: item.cat, price: item.price, unit: item.unit || "", kind: item.kind, qty: qty });
     }
     save(); render();
@@ -222,7 +221,11 @@
     var id = li.getAttribute("data-id");
     if (e.target.closest(".sk-rm")) return remove(id);
     var st = e.target.closest("[data-step]");
-    if (st) { var it = find(id), step = it.cat === "bento" ? 5 : 1; setQty(id, it.qty + step * +st.getAttribute("data-step")); }
+    if (st) {
+      var it = find(id), dir = +st.getAttribute("data-step");
+      if (dir < 0 && isBento(it) && bentoCount() - 1 < BENTO_MIN) { showToast("Bento needs at least <b>" + BENTO_MIN + " sets</b>. Tap Remove to take it out."); return; }
+      setQty(id, it.qty + dir);
+    }
   });
   list.addEventListener("change", function (e) {
     if (e.target.matches(".sk-qty input")) setQty(e.target.closest("[data-id]").getAttribute("data-id"), parseInt(e.target.value, 10));
