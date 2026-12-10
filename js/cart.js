@@ -3,7 +3,9 @@
    and the finished order is sent to us on WhatsApp (or by email). */
 (function () {
   "use strict";
-  var WA = "6581832445", EMAIL = "catering@shaabaz.com", DELIVERY = 50, BENTO_MIN = 30;
+  var WA = "6581832445", EMAIL = "catering@shaabaz.com", DELIVERY = 50, BENTO_MIN = 30, GST = 0.09, LEAD_DAYS = 2;
+  // Paste the Google Sheet web-app link here to keep a copy of every order and enquiry (see tools/customer-sheet.gs)
+  var SHEET_URL = "";
   var KEY = "sk-cart-v1";
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
@@ -11,6 +13,20 @@
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
   var money = function (n) { return "$" + (Math.round(n * 100) / 100).toFixed(2).replace(/\.00$/, ""); };
   var onMenus = !!$(".menu-panel");
+  var iso = function (d) { var x = new Date(d); x.setMinutes(x.getMinutes() - x.getTimezoneOffset()); return x.toISOString().slice(0, 10); };
+  var earliest = function () { var d = new Date(); d.setDate(d.getDate() + LEAD_DAYS); return iso(d); };
+  var niceDate = function (v) {
+    if (!v) return "";
+    var d = new Date(v + "T00:00:00");
+    return isNaN(d) ? v : d.toLocaleDateString("en-SG", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+  };
+  var tooSoon = function (v) { return v && v < earliest(); };
+  // Every date box on the site: no dates earlier than 2 days from today
+  $$('input[type="date"]').forEach(function (el) { el.min = earliest(); });
+  var sendSheet = function (data) {
+    if (!SHEET_URL) return;
+    try { fetch(SHEET_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) }); } catch (e) {}
+  };
 
   /* ---------- Saved cart ---------- */
   var state;
@@ -78,7 +94,9 @@
     '<h3>Your details</h3>' +
     '<label>Your name<input name="name" autocomplete="name" required></label>' +
     '<label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="e.g. 9123 4567"></label>' +
+    '<label>Email <small>(optional)</small><input name="email" type="email" autocomplete="email" inputmode="email" placeholder="for your invoice"></label>' +
     '<div class="sk-two"><label>Date<input name="date" type="date" required></label><label>Time<input name="time" type="time"></label></div>' +
+    '<p class="sk-small sk-lead">Please order at least <b>2 days</b> before your event.</p>' +
     '<label class="sk-guests" hidden>How many guests?<input name="guests" type="number" min="1" inputmode="numeric" placeholder="e.g. 100"></label>' +
     '<fieldset class="sk-get"><legend>How do you get the food?</legend>' +
     '<label class="sk-opt"><input type="radio" name="get" value="delivery"><span><b>Delivery</b><small>$50 per trip</small></span></label>' +
@@ -90,7 +108,7 @@
     '<p class="sk-error" role="alert" hidden></p>' +
     '<button class="btn btn-gold sk-send" type="submit"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.3.6 4.5 1.8 6.4L3 29l7.2-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3z"/></svg>Send my order on WhatsApp</button>' +
     '<button class="sk-email" type="button">or send it by email</button>' +
-    '<p class="sk-small sk-how">We will reply to confirm your order and how to pay. Nothing is charged on this website.</p>' +
+    '<p class="sk-small sk-how">We will reply to confirm your order and how to pay. Nothing is charged on this website. We keep your details only to handle your orders.</p>' +
     '</form>' +
     '<div class="sk-done" hidden><h3>Almost done!</h3><p>WhatsApp has opened with your order. <b>Press send there</b> and we will reply to confirm.</p><p class="sk-small">WhatsApp did not open? <a class="sk-wa-again" href="#" target="_blank" rel="noopener">Tap here</a> or <a class="sk-mail-again" href="#">email us</a>.</p><div class="sk-done-btns"><button class="btn btn-dark no-arrow" type="button" data-close>Back to the website</button><button class="sk-clear" type="button">Start a new order</button></div></div>' +
     '</div></div>';
@@ -135,6 +153,11 @@
   };
 
   var subtotal = function () { return state.items.reduce(function (n, it) { return n + (it.price != null ? it.price * it.qty : 0); }, 0); };
+  var round2 = function (n) { return Math.round(n * 100) / 100; };
+  var totals = function () {
+    var food = subtotal(), del = (state.form.get || "delivery") === "delivery" ? DELIVERY : 0, gst = round2((food + del) * GST);
+    return { food: food, del: del, gst: gst, total: round2(food + del + gst) };
+  };
 
   var render = function () {
     var n = count(), items = state.items;
@@ -177,11 +200,12 @@
     $$('input[name="get"]', form).forEach(function (r) { r.checked = r.value === get; });
     $(".sk-addr", drawer).hidden = get !== "delivery";
     form.address.required = get === "delivery";
-    var del = get === "delivery" ? DELIVERY : 0, total = st + del, quote = items.some(function (it) { return it.price == null; });
+    var t = totals(), del = t.del, quote = items.some(function (it) { return it.price == null; });
     $(".sk-total", drawer).innerHTML =
       (st ? '<div><span>Food</span><span>' + money(st) + '</span></div>' : "") +
       '<div><span>' + (get === "delivery" ? "Delivery" : "Self collection") + '</span><span>' + (del ? money(del) : "Free") + '</span></div>' +
-      (st ? '<div class="sk-grand"><span>Total' + (quote ? " so far" : "") + '</span><span>' + money(total) + '</span></div>' : "") +
+      (st ? '<div><span>GST 9%</span><span>' + money(t.gst) + '</span></div>' +
+            '<div class="sk-grand"><span>Total' + (quote ? " so far" : "") + ' <small>(incl. GST)</small></span><span>' + money(t.total) + '</span></div>' : "") +
       (quote ? '<p class="sk-small">Buffet and live station prices depend on your menu and guest count. We will send you the price.</p>' : "");
 
     // keep Add buttons in step with the cart
@@ -205,11 +229,10 @@
   });
 
   // Remember what they typed
-  ["name", "phone", "date", "time", "guests", "address", "notes"].forEach(function (k) { if (state.form[k] && form[k]) form[k].value = state.form[k]; });
+  ["name", "phone", "email", "date", "time", "guests", "address", "notes"].forEach(function (k) { if (state.form[k] && form[k]) form[k].value = state.form[k]; });
   form.addEventListener("input", function (e) { if (e.target.name && e.target.name !== "get") { state.form[e.target.name] = e.target.value; save(); } });
   form.addEventListener("change", function (e) { if (e.target.name === "get") { state.form.get = e.target.value; save(); render(); } });
-  var today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
-  form.date.min = today.toISOString().slice(0, 10);
+  form.date.min = earliest();
 
   /* ---------- Open / close ---------- */
   var lastFocus = null;
@@ -240,11 +263,6 @@
     var d = new Date(), p = function (n) { return (n < 10 ? "0" : "") + n; };
     return "SK-" + p(d.getDate()) + p(d.getMonth() + 1) + "-" + (1000 + Math.floor(Math.random() * 9000));
   };
-  var niceDate = function (v) {
-    if (!v) return "";
-    var d = new Date(v + "T00:00:00");
-    return isNaN(d) ? v : d.toLocaleDateString("en-SG", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
-  };
   var orderText = function (r) {
     var f = state.form, L = [], st = subtotal(), get = f.get || "delivery";
     L.push("Hi Shaabaz Kitchen! I'd like to order. (Order " + r + ")", "");
@@ -258,11 +276,14 @@
       });
     }
     if (dishes.length) { L.push("", "*Dishes I want in my buffet*"); dishes.forEach(function (d) { L.push("- " + d.name); }); }
-    L.push("", "*Details*", "Name: " + (f.name || ""), "Phone: " + (f.phone || ""), "Date: " + niceDate(f.date) + (f.time ? ", " + f.time : ""));
+    L.push("", "*Details*", "Name: " + (f.name || ""), "Phone: " + (f.phone || ""));
+    if (f.email) L.push("Email: " + f.email);
+    L.push("Date: " + niceDate(f.date) + (f.time ? ", " + f.time : ""));
     if (needsGuests()) L.push("Guests: " + (f.guests || ""));
     L.push(get === "delivery" ? "Delivery ($50 per trip) to: " + (f.address || "").replace(/\s*\n\s*/g, ", ") : "Self collection (free) at Bedok Food City");
     if (f.notes) L.push("Notes: " + f.notes);
-    if (st) L.push("", "Food: " + money(st), "Delivery: " + (get === "delivery" ? money(DELIVERY) : "Free"), "Total" + (needsGuests() ? " so far" : "") + ": " + money(st + (get === "delivery" ? DELIVERY : 0)));
+    var t = totals();
+    if (st) L.push("", "Food: " + money(t.food), "Delivery: " + (t.del ? money(t.del) : "Free"), "GST 9%: " + money(t.gst), "*Total" + (needsGuests() ? " so far" : "") + " (incl. GST): " + money(t.total) + "*");
     L.push("", "Please confirm my order. Thank you!");
     return L.join("\n");
   };
@@ -275,6 +296,7 @@
       if (needsGuests()) need.push(["guests", "how many guests"]);
       if ((state.form.get || "delivery") === "delivery") need.push(["address", "the delivery address"]);
       for (var i = 0; i < need.length; i++) if (!String(form[need[i][0]].value).trim()) { bad = form[need[i][0]]; msg = "Please fill in " + need[i][1] + "."; break; }
+      if (!bad && tooSoon(form.date.value)) { bad = form.date; msg = "Please order at least 2 days ahead. The earliest date is " + niceDate(earliest()) + "."; }
     }
     $$(".sk-bad", form).forEach(function (x) { x.classList.remove("sk-bad"); });
     err.hidden = !msg; err.textContent = msg;
@@ -282,7 +304,11 @@
     return true;
   };
   var links = function () {
-    var r = ref(), text = orderText(r);
+    var r = ref(), text = orderText(r), f = state.form, t = totals();
+    sendSheet({ type: "Order", ref: r, name: f.name || "", phone: f.phone || "", email: f.email || "", date: f.date || "", time: f.time || "",
+      guests: needsGuests() ? f.guests || "" : "", get: f.get === "collect" ? "Self collection" : "Delivery", address: f.get === "collect" ? "" : f.address || "",
+      items: state.items.map(function (it) { return it.price != null ? it.qty + " x " + it.name : it.name; }).join("; "),
+      total: t.food ? t.total : "", notes: f.notes || "", page: location.pathname.split("/").pop() || "index.html" });
     return {
       wa: "https://wa.me/" + WA + "?text=" + encodeURIComponent(text),
       mail: "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Catering order " + r + " - " + (state.form.name || "")) + "&body=" + encodeURIComponent(text)
@@ -302,6 +328,43 @@
     if (!check()) return;
     var l = links(); location.href = l.mail; done(l);
   });
+
+
+  /* ---------- Wedding enquiry form (Catering page) -> catering manager's WhatsApp ---------- */
+  var wf = document.getElementById("wedding-form");
+  if (wf) wf.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var err = $(".sk-error", wf), bad = null, msg = "";
+    var need = [["name", "your name"], ["phone", "your phone number"], ["date", "the wedding date"], ["guests", "how many guests"]];
+    for (var i = 0; i < need.length; i++) if (!String(wf[need[i][0]].value).trim()) { bad = wf[need[i][0]]; msg = "Please fill in " + need[i][1] + "."; break; }
+    if (!bad && tooSoon(wf.date.value)) { bad = wf.date; msg = "Please book at least 2 days ahead. The earliest date is " + niceDate(earliest()) + "."; }
+    $$(".sk-bad", wf).forEach(function (x) { x.classList.remove("sk-bad"); });
+    err.hidden = !msg; err.textContent = msg;
+    if (bad) { bad.classList.add("sk-bad"); bad.focus(); return; }
+    var v = function (k) { return String(wf[k].value).trim(); };
+    var L = ["Hi Shaabaz Kitchen! I'd like to plan my wedding catering.", "",
+      "Name: " + v("name"), "Phone: " + v("phone"), "Wedding date: " + niceDate(v("date")), "Guests: " + v("guests")];
+    if (v("venue")) L.push("Venue: " + v("venue"));
+    if (v("message")) L.push("Notes: " + v("message"));
+    sendSheet({ type: "Wedding enquiry", name: v("name"), phone: v("phone"), date: v("date"), guests: v("guests"), address: v("venue"), notes: v("message"), page: "events.html" });
+    window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(L.join("\n")), "_blank", "noopener");
+    $(".wed-done", wf).hidden = false;
+  });
+
+  /* ---------- Contact page form: 2-day rule + keep a copy ---------- */
+  var cf = document.getElementById("enquiry");
+  if (cf) document.addEventListener("submit", function (e) {
+    if (e.target !== cf) return;
+    if (tooSoon(cf.date && cf.date.value)) {
+      e.preventDefault(); e.stopImmediatePropagation();
+      cf.date.setCustomValidity("Please choose a date at least 2 days from today (" + niceDate(earliest()) + " or later).");
+      cf.date.reportValidity();
+      cf.date.addEventListener("input", function () { cf.date.setCustomValidity(""); }, { once: true });
+      return;
+    }
+    var g = function (k) { return cf[k] ? String(cf[k].value).trim() : ""; };
+    sendSheet({ type: "Enquiry: " + g("event"), name: g("name"), phone: g("phone"), date: g("date"), guests: g("guests"), get: g("get"), notes: g("message"), page: "contact.html" });
+  }, true);
 
   /* ---------- "Add" buttons on the menus page ---------- */
   var menuItems = onMenus ? readMenu(document) : null;

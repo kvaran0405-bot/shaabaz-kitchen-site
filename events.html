@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=202612100330">
-<link rel="stylesheet" href="css/cart.css?v=202612100400">
+<link rel="stylesheet" href="css/cart.css?v=202612101300">
 </head>
 <body>
 <div class="loader intro" aria-hidden="true"><canvas class="intro-steam"></canvas><div class="loader-inner"><img src="images/logo-full.png" alt="" width="240" height="262"></div></div>
@@ -57,7 +57,22 @@
 </section>
 <section class="scene auto" data-scene style="padding-top:0">
   <div class="wrap">
-    <div class="row" id="weddings"><div class="ph reveal" data-photo="images/photos/event-wedding.jpg" role="img" aria-label="Wedding photo"><span>Wedding photo<em>event-wedding.jpg</em></span><video class="ph-video" src="images/photos/biryani-garnish-m.mp4" poster="images/photos/hero-biryani-m.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div><div class="reveal d1"><h2>Wedding <em class="gold" style="font-weight:400">catering</em></h2><p class="lead">Authentic Chulia cuisine for your big day. Our chefs and event coordinators work with you on a custom menu, from starters to a grand multi-course feast, with our Chulia biryani as the star.</p><ul class="tick-list"><li>Buffet, banquet platters or live stations</li><li>Venue, decoration and styling, event logistics</li><li>Halal, cooked fresh for 50 to 5,000 guests</li></ul><div class="btn-row"><a class="btn btn-gold" href="contact.html#wedding">Plan My Wedding</a><a class="btn btn-dark" href="menus.html#buffet">See menu</a></div></div></div>
+    <div class="row" id="weddings"><div class="ph reveal" data-photo="images/photos/event-wedding.jpg" role="img" aria-label="Wedding photo"><span>Wedding photo<em>event-wedding.jpg</em></span><video class="ph-video" src="images/photos/biryani-garnish-m.mp4" poster="images/photos/hero-biryani-m.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div><div class="reveal d1"><h2>Wedding <em class="gold" style="font-weight:400">catering</em></h2><p class="lead">Authentic Chulia cuisine for your big day. Our chefs and event coordinators work with you on a custom menu, from starters to a grand multi-course feast, with our Chulia biryani as the star.</p><ul class="tick-list"><li>Buffet, banquet platters or live stations</li><li>Venue, decoration and styling, event logistics</li><li>Halal, cooked fresh for 50 to 5,000 guests</li></ul><form class="wed-form glass" id="wedding-form" novalidate>
+  <h3>Plan my wedding</h3>
+  <p class="sk-small">Fill this in and tap send. It goes straight to our wedding catering manager on WhatsApp.</p>
+  <div class="wed-grid">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Phone / WhatsApp<input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+    <label>Wedding date<input name="date" type="date" required></label>
+    <label>Number of guests<input name="guests" type="number" min="1" inputmode="numeric" required></label>
+  </div>
+  <label>Venue <small>(optional)</small><input name="venue" placeholder="e.g. void deck, hall, home"></label>
+  <label>Anything else? <small>(optional)</small><textarea name="message" rows="2" placeholder="Dishes you'd like, live stations, budget"></textarea></label>
+  <p class="sk-error" role="alert" hidden></p>
+  <button class="btn btn-gold no-arrow wed-send" type="submit"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.3.6 4.5 1.8 6.4L3 29l7.2-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3z"/></svg>Send to our wedding manager</button>
+  <p class="sk-small wed-done" hidden>WhatsApp has opened with your details. <b>Press send there</b> and our wedding manager will reply.</p>
+</form>
+<div class="btn-row"><a class="btn btn-dark" href="menus.html#buffet">See menu</a></div></div></div>
     <div class="row"><div class="reveal d1"><h2>Corporate <em class="gold" style="font-weight:400">events</em></h2><p class="lead">From executive lunches to grand dinners. Buffets, interactive food stations and dessert spreads, from Western delights to Malay kuih and Indian sweets.</p><p class="lead"><b class="gold">Corporate bento menu:</b> twelve premium weekday bento sets from $6, like Chulia Biryani with authentic dalcha ($9.50), Chicken Dum Biryani ($8) and Butter Chicken with Kashmiri pulao ($8.50). Minimum 30 pax. Schools and offices, WhatsApp <a class="gold" href="https://wa.me/6582427225">8242 7225</a>.</p><div class="btn-row"><a class="btn btn-gold" href="menus.html#bento">See bento menu</a><a class="btn btn-dark" href="menus.html#buffet">See buffet menu</a></div></div><div class="ph reveal" data-photo="images/photos/event-corporate.jpg" role="img" aria-label="Corporate photo"><span>Corporate photo<em>event-corporate.jpg</em></span></div></div>
     <div class="row"><div class="ph reveal" data-photo="images/photos/event-party.jpg" role="img" aria-label="Birthday photo"><span>Birthday photo<em>event-party.jpg</em></span></div><div class="reveal d1"><h2>Birthday <em class="gold" style="font-weight:400">parties</em></h2><p class="lead">Buffets, birthday lunches and an ice cream dessert to end the day sweetly.</p><div class="btn-row"><a class="btn btn-dark" href="menus.html#buffet">See menu</a></div></div></div>
     <div class="row"><div class="reveal d1"><h2>Family <em class="gold" style="font-weight:400">functions</em></h2><p class="lead">Anniversaries, reunions and festive gatherings. Starters like our President Lamb Soup, hearty mains, and desserts from kuih to epok-epok.</p><div class="btn-row"><a class="btn btn-dark" href="menus.html#buffet">See menu</a></div></div><div class="ph reveal" data-photo="images/photos/event-family.jpg" role="img" aria-label="Family photo"><span>Family photo<em>event-family.jpg</em></span></div></div>
@@ -101,6 +116,6 @@
 <a class="wa-float" href="https://wa.me/6581832445?text=Hi%20Shaabaz%20Kitchen!%20I%27d%20like%20to%20enquire%20about%20catering." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.3.6 4.5 1.8 6.4L3 29l7.2-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.2c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.1-4.1-.3-.4c-1-1.6-1.6-3.5-1.6-5.5C5.2 9.8 10 5.1 16 5.1s10.8 4.7 10.8 10.5S21.9 26.2 16 26.2zm5.9-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
 <script src="js/premium.js?v=202612100330" defer></script>
 <script src="js/main.js?v=202612100330" defer></script>
-<script src="js/cart.js?v=202612100400" defer></script>
+<script src="js/cart.js?v=202612101300" defer></script>
 </body>
 </html>
