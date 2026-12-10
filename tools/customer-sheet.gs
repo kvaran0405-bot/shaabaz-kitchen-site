@@ -21,6 +21,7 @@
  *  c. It replies with an API key. Put your number and the key below, Save,
  *     then Deploy > Manage deployments > edit > Version: New version > Deploy.
  */
+var SHEET_ID = "1-ZqHT0ER4dZIHtsB4My49VmYrQULSUZl2oy1ohiUzk8"; // "Shaabaz website customers"
 var ALERT_EMAIL = "";              // leave empty to email the sheet owner (you)
 var MY_WHATSAPP = "6581832445";    // Kamal's WhatsApp (country code, no + or spaces)
 var CALLMEBOT_KEY = "";            // the key CallMeBot sends you
@@ -34,7 +35,7 @@ function doPost(e) {
   var d;
   try {
     d = JSON.parse(e.postData.contents || "{}");
-    var ss = SpreadsheetApp.getActiveSpreadsheet();
+    var ss = SpreadsheetApp.openById(SHEET_ID);
     var sh = ss.getSheetByName("Customers") || ss.insertSheet("Customers");
     if (sh.getLastRow() === 0) { sh.appendRow(HEADERS); sh.setFrozenRows(1); sh.getRange(1, 1, 1, HEADERS.length).setFontWeight("bold"); }
     var clean = function (v) { v = String(v == null ? "" : v).slice(0, 2000); return /^[=+\-@]/.test(v) ? "'" + v : v; };
@@ -72,4 +73,13 @@ function alertMe(d) {
         "&text=" + encodeURIComponent(text) + "&apikey=" + encodeURIComponent(CALLMEBOT_KEY), { muteHttpExceptions: true });
     } catch (err) { console.error(err); }
   }
+}
+
+// Run once from the Apps Script editor (select "setup", press Run) to grant permissions.
+function setup() {
+  var ss = SpreadsheetApp.openById(SHEET_ID);
+  var sh = ss.getSheetByName("Customers") || ss.insertSheet("Customers");
+  if (sh.getLastRow() === 0) { sh.appendRow(HEADERS); sh.setFrozenRows(1); sh.getRange(1, 1, 1, HEADERS.length).setFontWeight("bold"); }
+  MailApp.getRemainingDailyQuota();
+  UrlFetchApp.getRequest("https://api.callmebot.com/");
 }
