@@ -5,7 +5,7 @@
   "use strict";
   var WA = "6581832445", EMAIL = "catering@shaabaz.com", DELIVERY = 50, BENTO_MIN = 30, GST = 0.09, LEAD_DAYS = 2;
   // Paste the Google Sheet web-app link here to keep a copy of every order and enquiry (see tools/customer-sheet.gs)
-  var SHEET_URL = "";
+  var SHEET_URL = "https://script.google.com/macros/s/AKfycbyyPkk5q2oJczxES5fohMC0evUjxeL0EbokhXKmAmQEHA0tC5BfD1lCcvTdDq9qHuFA/exec";
   var KEY = "sk-cart-v1";
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
