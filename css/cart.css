@@ -170,3 +170,21 @@ html.sk-lock, html.sk-lock body { overflow: hidden; }
 .sk-toast span { min-width: 0; line-height: 1.35; }
 .sk-sfield input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
 .sk-toast { width: max-content; border-radius: 20px; }
+
+/* Wedding enquiry form (Catering page) */
+.wed-form { margin: 22px 0 6px; padding: 22px; display: grid; gap: 12px; }
+.wed-form h3 { font-size: 1.35rem; }
+.wed-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.wed-form label { text-transform: none; letter-spacing: normal; font-size: .84rem; font-weight: 600; color: var(--cream); display: grid; gap: 6px; }
+.wed-form label small { font-weight: 400; color: var(--muted); }
+.wed-form input, .wed-form textarea { width: 100%; min-width: 0; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line-soft); background: rgba(255, 255, 255, .06); color: var(--white); font: 500 1rem var(--sans); color-scheme: dark; }
+.wed-form input[type="date"] { -webkit-appearance: none; appearance: none; min-height: 48px; }
+.wed-form input:focus, .wed-form textarea:focus { outline: none; border-color: var(--gold); }
+.wed-form .sk-bad { border-color: #ff8a7a; box-shadow: 0 0 0 3px rgba(255, 138, 122, .25); }
+.wed-send { justify-content: center; }
+.wed-done[hidden] { display: none; }
+.wed-done { color: var(--gold); }
+#wedding-form { scroll-margin-top: 110px; }
+@media (max-width: 560px) { .wed-grid { grid-template-columns: 1fr; } }
+.sk-lead { margin-top: -6px; }
+.sk-grand small { font-size: .7rem; font-weight: 500; color: var(--muted); }
