@@ -11,7 +11,7 @@ may be changed (we resized them) and the changed copy keeps the same licence.
 | Beef Curry | beef-curry.jpg | Dr. Chinchu C. | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kerala_Beef_Curry.jpg |
 | Beef Rendang | beef-rendang.jpg | Miansari66 | CC0 | https://commons.wikimedia.org/wiki/File:Beef_Rendang..JPG |
 | Biryani Rice | biryani-rice.jpg | Muhammad Umair Mirza | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Biryani_of_Lahore.jpg |
-| Brownies | brownies.jpg | Missvain | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Dolly_Pardon%27s_Fabulously_Fudgy_Brownies_-_October_2023_-_Sarah_Stierch.jpg |
+| Brownies | brownies.jpg | Shaabaz Kitchen | Own photo | Kamal's Google Drive (4th folder) |
 | Bubur Pulut Hitam | bubur-pulut-hitam.jpg | amrufm | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Bubur_Pulut_Hitam.jpg |
 | Butter Chicken | butter-chicken.jpg | stu_spivack | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Chicken_makhani.jpg |
 | Cereal Prawn | cereal-prawn.jpg | Zheng Zhou | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cereal_prawns.jpg |
