@@ -176,7 +176,7 @@
     var html = others.map(function (it) {
       var priced = it.price != null;
       return '<li class="sk-item" data-id="' + esc(it.id) + '"><div class="sk-item-main"><span class="sk-cat">' + esc(CAT_LABEL[it.cat] || "") + '</span><b>' + esc(it.name) + '</b>' +
-        '<span class="sk-price">' + (priced ? money(it.price) + " / " + esc(it.unit || "set") + " + GST" : "Price: we send you a quote") + '</span></div>' +
+        '<span class="sk-price">' + (priced ? money(it.price) + " / " + esc(it.unit || "set") : "Price: we send you a quote") + '</span></div>' +
         (priced ? '<div class="sk-qty"><button type="button" data-step="-1" aria-label="One less">−</button><input type="number" min="0" inputmode="numeric" value="' + it.qty + '" aria-label="How many ' + esc(it.name) + '"><button type="button" data-step="1" aria-label="One more">+</button></div><span class="sk-line">' + money(it.price * it.qty) + '</span>' : '') +
         '<button type="button" class="sk-rm" aria-label="Remove ' + esc(it.name) + '">Remove</button></li>';
     }).join("");
