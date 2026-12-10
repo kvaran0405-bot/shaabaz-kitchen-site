@@ -223,7 +223,7 @@
     var st = e.target.closest("[data-step]");
     if (st) {
       var it = find(id), dir = +st.getAttribute("data-step");
-      if (dir < 0 && isBento(it) && bentoCount() - 1 < BENTO_MIN) { showToast("Bento needs at least <b>" + BENTO_MIN + " sets</b>. Tap Remove to take it out."); return; }
+      if (dir < 0 && isBento(it) && bentoCount() - 1 < BENTO_MIN) { var w = $(".sk-warn", drawer); w.innerHTML = "<p>Bento needs at least <b>" + BENTO_MIN + " sets</b> in total. To take it out, tap <b>Remove</b>.</p>"; w.hidden = false; return; }
       setQty(id, it.qty + dir);
     }
   });
